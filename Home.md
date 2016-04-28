@@ -1,6 +1,3 @@
-###Welcome to the Spoon-Knife wiki!
+### Welcome to the Getting Started with Team Repos wiki!
 
-
-This repo is for demonstration purposes only.
-
-kappa kappa kappa. raise ur kappa peeps
+as you may have noticed "templetontitan01" is now "Getting Started with Team Repos"
