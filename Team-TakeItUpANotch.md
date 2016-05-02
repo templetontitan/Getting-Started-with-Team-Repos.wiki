@@ -8,3 +8,5 @@ Edmond Huang
 Carl Janze  
 
 JON SNOW IS REBORN
+
+I HATE U ALL - EDMOND
