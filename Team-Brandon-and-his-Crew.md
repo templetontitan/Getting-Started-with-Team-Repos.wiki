@@ -1,5 +1,6 @@
 My name is Kent and im currently plat 3
 
-hello-Tommy Huang
+hello-Tommy Hang
 
 ^ Brandon
+
