@@ -3,3 +3,8 @@
 ### you should call us tim
 
 We are the United Tims
+
+Tim's Members
+-Kevin
+-Christine
+-John
