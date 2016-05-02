@@ -9,6 +9,6 @@ Tim's Members
 * -Christine
 * -John
 
-hello.
+what do we do now?
 
 Hello.
