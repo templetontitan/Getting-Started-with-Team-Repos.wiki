@@ -1,2 +1,2 @@
 Resources
-* [GitHub guide "Hello, World!"](https://guides.github.com/activities/hello-world/ target="_blank") - good for how to _create a branch_
+* <https://guides.github.com/activities/hello-world/ title="GitHub guide 'Hello, World!'"  target="_blank") - good for how to _create a branch_
