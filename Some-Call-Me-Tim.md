@@ -9,7 +9,7 @@ Tim's Members
 * -Christine
 * -John
 
-what do we do now?
+Do you think John is here?
 
 We wait.
 
