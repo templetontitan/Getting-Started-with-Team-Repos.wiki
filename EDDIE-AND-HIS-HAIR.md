@@ -1,5 +1,3 @@
--[Eddie and his hair] are finished with creating a wiki page and leaving a message.-
-
 **Group Members~**
 * Dingus Jonathan
 * meow Johnson
