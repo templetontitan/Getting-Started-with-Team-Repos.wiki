@@ -1,3 +1,8 @@
+**Group Members~**
+* Dingus Jonathan
+* meow Johnson
+* hairy edmeister
+
 suhh dude - jonathan
 
 meow - johnson
