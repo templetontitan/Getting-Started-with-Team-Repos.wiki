@@ -11,6 +11,5 @@ Tim's Members
 
 what do we do now?
 
-Hello.
-
+We wait.
 ~!
