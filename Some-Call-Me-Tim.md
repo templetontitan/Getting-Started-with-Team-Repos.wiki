@@ -11,6 +11,6 @@ Tim's Members
 
 Do you think John is here?
 
-We wait.
+Yes, John is here
 
 ~!
