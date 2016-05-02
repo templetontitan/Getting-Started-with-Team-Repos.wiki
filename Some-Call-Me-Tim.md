@@ -4,7 +4,7 @@
 
 We are the United Tims
 
-* Tim's Members
+Tim's Members
 * -Kevin
 * -Christine
 * -John
